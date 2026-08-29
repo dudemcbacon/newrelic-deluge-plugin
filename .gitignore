@@ -1,0 +1,31 @@
+# Build artifacts from setup.py / build-egg.sh
+build/
+dist/
+*.egg
+*.egg-info/
+.eggs/
+
+# Python bytecode
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Test / coverage
+.pytest_cache/
+.coverage
+.coverage.*
+htmlcov/
+.tox/
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Editors and tooling
+.idea/
+.vscode/
+*.swp
+
+# macOS
+.DS_Store
